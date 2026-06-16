@@ -2,256 +2,50 @@
 <html>
 <head>
 	<meta charset="utf-8">
-	<title>Karm</title>
-	<style type="text/css">
-	@font-face {
-	    font-family: 'AstaSans';
-	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2505-1@1.0/AstaSans-Light.woff2') format('woff2');
-	    font-weight: 300;
-	    font-display: swap;
-	}
-
-	@font-face {
-	    font-family: 'AstaSans';
-	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2505-1@1.0/AstaSans-Regular.woff2') format('woff2');
-	    font-weight: 400;
-	    font-display: swap;
-	}
-
-	@font-face {
-	    font-family: 'AstaSans';
-	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2505-1@1.0/AstaSans-Medium.woff2') format('woff2');
-	    font-weight: 500;
-	    font-display: swap;
-	}
-
-	@font-face {
-	    font-family: 'AstaSans';
-	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2505-1@1.0/AstaSans-SemiBold.woff2') format('woff2');
-	    font-weight: 600;
-	    font-display: swap;
-	}
-
-	@font-face {
-	    font-family: 'AstaSans';
-	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2505-1@1.0/AstaSans-Bold.woff2') format('woff2');
-	    font-weight: 700;
-	    font-display: swap;
-	}
-
-	@font-face {
-	    font-family: 'AstaSans';
-	    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2505-1@1.0/AstaSans-ExtraBold.woff2') format('woff2');
-	    font-weight: 800;
-	    font-display: swap;
-	}
-	    html{font-family: 'AstaSans';
-	    	font-weight: 500;
-	    	font-size: 16px;
-	    	line-height: 1.5;
-	    	word-break: keep-all;}
-
-		body,h1,h2,h3,p,ol,ul{margin: 0;padding: 0}
-		header{padding: 160px 0px 0px 0px; }
-		section{background: white;padding: 200px 0px 300px 0px;}
-		.wrap{width: 800px; margin: auto;position: relative;}
-		.logo h1{font-weight: 800;font-size: 1.2rem;
-			padding: 8px 12px;cursor: pointer;}
-
-		h1{font-size: 4rem;text-align: center;padding: 150px 0px}
-		h2{margin: 100px 0px 20px;
-			font-weight: 800;font-size: 3rem;line-height: 1.2;}
-		h3{font-size: 2rem; 
-			margin: 20px 0px 30px}	
-		h4{font-size: 1rem;font-weight: 500;}
-		p{margin: 30px 0px; font-size: 1.2rem;}
-		mark{background-color: black;color: white;padding: 3px;}
-		mark2{background-color: #f3eee8;color: black;padding: 3px;}
-
-		/*div,section,h2,p{border: 1px solid black;}*/
-		img{width: 100%;display: block;}
-
-		.left-spacing{padding-left: 200px;}
-		.right-spacing{padding-right: 200px;}
-		.center-spacing{padding: 0px 100px;text-align: center;}
-		
-		.bg-header{background: url(bg-rotate.png);
-			background-size: 50%;background-position: center;background-attachment: fixed;}
-		.bg-buda{background: url(https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3NsYTNyZXJ4OGJnZDdpMzBhd2pkZW1qcnh0b3ltYmtqZzVoMWVobyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26n6G8lRMOrYC6rFS/giphy.gif);background-attachment: fixed;background-size: cover;}
-		.bg-selfpr{background: url(3-selfpr.jpg);
-			background-attachment: fixed;background-size: 430px auto;}
-		.bg-grad{background: linear-gradient(white, orangered);}
-		.bg-thr{background: url(bg-thrid.jpg);background-size: cover;
-			background-attachment: fixed;}
-		.bg-white{background: white;}
-		.big{font-size: 6rem; font-weight: 800;position: absolute; left:-120px;top: 300px;}
-
-		.box-wrap{display: flex;gap: 20px;}
-		.box{flex: 1;background: white;color: black;
-			box-shadow: 3px 8px 10px rgba(0,0,0,0.5);
-		    padding: 40px;text-align: center;
-		    font-weight: 800;font-size: 1.8rem;border-radius: 12px;}
-		.box:hover{transform: scale(1.05);}
-		
-
-
-		.font-white{color: white;}
-		.flex{display: flex;justify-content: space-between;}
-		.right-img {display: flex;justify-content: right;gap: 0px;
-    	flex-wrap: wrap;}
-		section img{border-radius: 50%; width: 80%}	
-		.rotate-img img{animation: rotateImage 13s linear infinite;}
-		.rotate-img2 img{animation: rotateImage 6s linear infinite;width: 20%;}		
-		
-		/*css animation definition*/
-		@keyframes rotateImage{0%{transform: rotate(0deg);}100%{transform:  rotate(360deg);}}
-		
-		/*CSS flex 옵션이 많으니 그때그때 찾아서 하기*/
-		nav{position: fixed;background: white;width: 100%;justify-content: center;z-index: 100;padding-top: 20px}
-		nav ul{list-style: none;}
-		nav ul li a{text-decoration: none;
-				display: block; 
-				padding: 8px 12px;
-				color: black;
-				}
-		nav ul li a:hover{background: orangered;color: white;
-				transition: all 0.5s;}
-
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style>
+		/*1.초기화*/
+		body,h1,h2,p{margin: 0;padding: 0}
+		section{background: chocolate;}
+		.contents{background: yellowgreen;
+				width: 500px;margin: auto;
+				position: relative;
+				padding: 200px 0px}
+		.tt{padding-left:250px;
+			padding-top: 100px;}
+		.p1{position: absolute;
+			left: -140px;top: 180px;}
+		.p2{position: absolute;
+			left: 230px;top: 180px;}
 	</style>
 </head>
 <body>
-	<nav>
-		<div class="wrap flex">
-			<div class="logo">
-				<h1>감</h1>
-			</div>
-			<ul class="flex">
-				<li><a href="#start">甘의 서론</a></li>
-				<li><a href="#fir">첫번째</a></li>
-				<li><a href="#sec">두번째</a></li>
-				<li><a href="#thr">세번째</a></li>
-				<li><a href="#fin">甘의 결론</a></li>		
-			</ul>
-		</div>
-	</nav>
-	<header class="" id="start">
-		<div class="wrap">
-			<div class="big">감(甘)</div>
-			<div class="rotate-img">
-				<img src="bg-rotate.png">
-			</div>
-		</div>
-	</header>
-	<section class="bg-grad">
-		<div class="wrap">
-			<h3 class="center-spacing"><em>“나 감씨 처음 들어봐.”</em></h3>
-			<p class="center-spacing">
-			과장 없이 살면서 백번은 넘게 들어본 말이다.
-			이름을 한번에 알아듣는 사람은 잘 없는 편이다.
-			한번에 알아들어주면 그 사람은 좋은 사람</p>
-			<p class="center-spacing">꽤 오래된 통계긴 하지만 2015년도 기준 전국에 <mark>6,024명.</mark><br>
-			생각보다 많다 싶을 수 있다.
-			어느정도 수치인지 감이 안온다면 살면서 감씨를 본 경험이 있는지 되짚어보면 느낌이 올 것이다.
-
-			일단 난 없다. 
-			감씨를 본 적 있다는 사람도 만난 적이 없다. 
-			전국에 만명도 안되는 성씨로 살면 <br>어떤 일들을 겪는가하면,</p>
+	<section>
+		<div class='contents'>
+			<h2 class="tt">으악 잠이 너무 옴</h2>
+			<img class="p1" src="cat.gif">
 		</div>
 	</section>
-	<section class="bg-buda" id="fir">
-		<div class="wrap font-white">
-			<img src="buda.jpg">
-			<h2 class="right-spacing">첫번째로, 늘 첫번째이다.<br>무슨 말인가?</h2>
-			<p class="right-spacing">나는 늘 1번이었다. 
-			어딜가나 늘, 초중고에 이어 대학교까지<br>
-			매도 먼저 맞는게 낫다는 말이 있긴하다지만
-			나은지는 여전히 잘 모르겠다.
-			자기소개를 해도, 발표를 해도, 수행평가를 봐도 늘 처음.
-			너무나 부담스럽다.
-
-			<br>특히 “맨앞 번호랑 맨뒷 번호 일어나서 가위바위보해!”라는 말이 정말 고통이었다.
-
-			<br>지면 앞번호 모두의 비난을 받았다. <s>(미안 ㅠㅠ)</s><br>
-			뭐 별거라고 중압감이 장난이 아니다.
-			
-			그래봤자 여전히 처음은 난데.</p>
+	<section>
+		<div class='contents'>
+			<h2>으악 잠이 너무 옴</h2>
+			<img class="p2" src="doll.gif"
+			style="z-index: 33;">
 		</div>
 	</section>
-	<section class="bg-karm" id="sec">
-		<div class="wrap">
-			<div class="right-img rotate-img2">
-				<img src="rotate-2.png">
-				<img src="rotate.png">
-				<img src="rotate-2.png">
-				<img src="rotate.png">
-			</div>	
-			<h2 class="left-spacing">두번째로, 감이지를 감이지라고<br>생각하지 않는다.</h2>
-			<p class="left-spacing">새학기만 되면 늘 불안에 떠는 순간이 있다.
-			선생님부터 교수님까지… <br>출석 부르실 때.</p>
-			<h3 class="left-spacing"><mark><em>“…김이지?”</em></mark></h3>
-			<p class="left-spacing">
-			뭐라고 대답해야할까. 아직도 고민이다.
-			어제도 나는 김이지로 불렸고 대답하지 못했다.
-			난가…?하다가 타이밍을 늘 놓쳐버린다.
-			내향인 X 회피형 극악의 조합인 나는 일단 상황을 회피한다.
-			나서서 감씨임을 주장할 자신은 없다.
-			알아서 감씨임을 알아차려주실 때까지…
+	<section>
+		<div class='contents'>
+			<h2 class="tt">으악 잠이 너무 옴</h2>
+			<img class="p3" src="baby.gif">
+		</div>
+	</section>	
+			<div class="marquee-wrapper">
+		<div class="marquee-group">
+		        <div class="marquee-item">Capture your Idea Capture your Idea &nbsp;</div>
+		        <div class="marquee-item">Capture your Idea Capture your Idea &nbsp;</div>
+		</div>
+		</div>	
 
-			<em>“감이진가..?”</em>
-			그제서야 대답한다.
-
-			알아차려 주시지 못한다면?
-			그냥 김이지로 살기도 했다.
-			날 아는 사람이 아무도 없던 교양에서 난 그냥 김이지로 한학기를 살았다.</p>
-			<p class="left-spacing">김이지, 강이지 심지어는 강아지까지 들어봤다.
-			아직까지도 강아지는 좀 너무하지않나? 싶긴하다.</p>
-			<div class="right-img rotate-img2">
-				<img src="rotate.png">
-				<img src="rotate-2.png">
-				<img src="rotate.png">
-			</div>			
-		</div>
-	</section>
-	<section class="bg-thr" id="thr">
-		<div class="wrap">
-			<div class="box-wrap">
-			    <div class="box">
-			    	감이지
-			    	<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWl0M3VreTFia2sxZzZ4MnliaWZmeW1uaGJ2ajljaWN6bjRuZWlqMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/xUPGcuclxAcM63vJAs/giphy.gif">
-			    </div>
-			    <div class="box">
-				    김이지
-				    <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWVmbDF2YTVid3JnZjNoc2Ntb2E1bTdtNmdlNDBzdDhleGJ5dnFjMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/K2S4BHPUZ19XiytxhU/giphy.gif">
-			    </div>
-			    <div class="box">
-				    강아지
-				    <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYXJhZHhzeXczYzlhcW0zNWUwN2xpZTAzdm5pdDV3Ym40OWsxeXhqMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/h4btZ7f3AI79rkN1CG/giphy.gif">
-			    </div>
-			</div>			
-			<h2 class="center-spacing">세번째이자 마지막으로는,<br>별명이다.</h2>
-			<p class="center-spacing">특이한 성+이름 조합으로 늘 다양한 놀림과 조롱거리가 되어왔다.<br>
-			감스트는 왜 하필 감스트인지,<br>
-			국어책에 감나무가 나오면,<br>
-			영어수업에 EASY라는 단어만 나오면 왜 다들 나를 쳐다보는지<br>
-
-			학창시절에는 늘 스트레스의 큰 요인이었다.</p>
-		</div>
-	</section>
-	<section class="bg-selfpr" id="fin">
-		<div class="wrap">
-			<h2 class="left-spacing"><mark2>그러나 요즘은<br>자기PR의 시대 아닌가?</mark2></h2>
-			<p class="left-spacing"><mark2>남들보다 쉽게 기억에 남을 수 있다는게 장점으로 보이기 시작했다. <br>모두가 기억에 남기위해 애쓸때, 이름으로 각인이 될 수 있다니 유리한 기분이다.<br>이름값을 하면서 살아보도록 해야겠다. 쉽게쉽게 가자고~</mark2></p>
-			<h3 class="left-spacing"><mark><em>Easygoing...</em></mark>
-			</h3>
-		</div>
-	</section>
-	<footer>
-		<div class="wrap">
-			<h3>KARM</h3>
-			<h4>Seoul National University of Science and Technology<br>
-			Test Website for Web Interaction Design <br>
-			2026감;甘&copy;2026 감이지 all rights reserved.</h4>
-		</div>
-	</footer>	
 </body>
 </html>
